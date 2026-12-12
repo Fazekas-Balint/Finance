@@ -29,3 +29,4 @@ npm run preview
 React 18 + TypeScript + Vite, Tailwind CSS 4, Recharts, lucide-react ikonok.
 Nincs backend, nincs külső hálózati hívás.
 
+https://codeweld.hu/
